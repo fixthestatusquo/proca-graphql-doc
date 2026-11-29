@@ -1,1 +1,0 @@
-import{Ot as e}from"../chunks/WhYXVPzS.js";import{r as t}from"../chunks/C7cR_j9M.js";import{n}from"../chunks/CinaxFcs.js";var r=e({load:()=>i});function i(){throw n(301,t)}export{r as universal};
